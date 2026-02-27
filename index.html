@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cloud Research Project</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Cloud Research Project</h1>
+  <div class="tabs">
+    <button class="tab-btn active" data-tab="iaas">IaaS</button>
+    <button class="tab-btn" data-tab="paas">PaaS</button>
+    <button class="tab-btn" data-tab="saas">SaaS</button>
+  </div>
+
+  <div class="tab-content" id="iaas">
+    <h2>IaaS</h2>
+    <p>Infrastructure as a Service provides virtualized computing resources.</p>
+  </div>
+  <div class="tab-content" id="paas" style="display:none;">
+    <h2>PaaS</h2>
+    <p>Platform as a Service provides platform allowing customers to develop, run, manage apps.</p>
+  </div>
+  <div class="tab-content" id="saas" style="display:none;">
+    <h2>SaaS</h2>
+    <p>Software as a Service delivers software over the internet on subscription basis.</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

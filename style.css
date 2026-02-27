@@ -1,0 +1,7 @@
+body { font-family:Arial,sans-serif; background:#f4f6f9; padding:40px; }
+.container { max-width:900px; margin:auto; background:white; padding:30px; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.1); }
+h1 { text-align:center; margin-bottom:30px; color:#28a745; }
+.tabs { display:flex; justify-content:center; margin-bottom:20px; }
+.tab-btn { padding:10px 15px; border:none; margin:0 5px; border-radius:6px; cursor:pointer; background:#ccc; color:white; font-weight:bold; }
+.tab-btn.active { background:#28a745; }
+.tab-content { padding:20px; border-top:1px solid #ddd; }
